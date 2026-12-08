@@ -34,7 +34,7 @@ Claude Manager lets you:
 - **Keep each account in its own place.** Desktop sign-in, Claude Code sign-in, sessions and settings live
   in that account's folder, apart from the others. You choose the folder.
 - **Take it anywhere.** It's one portable folder you can run from any drive or PC.
-- **Move your sessions.** Export an account's sessions to one zip and import it on another PC.
+- **Move your sessions.** Pick sessions and copy them to another account, or export them and import on another PC.
 - **Control Claude from Claude.** Any Claude session can open, close and add accounts for you.
 
 ## Download and start
@@ -42,10 +42,8 @@ Claude Manager lets you:
 1. Download `ClaudeManager-v…-win-x64.zip` from [Releases](../../releases/latest).
 2. Unzip it anywhere, such as `C:\Tools`, a USB drive, or OneDrive.
 3. Run `ClaudeManager.exe`. It finds your Claude and shows it as **Main**.
-4. Click **+ New instance**, give it a name, and pick a folder (or keep the suggested one).
+4. Click **+ Add account**, give it a name, and pick a folder (or keep the suggested one).
    Sign in to another Claude account in the window that opens.
-
-Optional: click **Connect Claude sessions** once to let Claude itself use Claude Manager (see below).
 
 **You need:**
 - Windows 10 or 11 (64-bit)
@@ -57,59 +55,57 @@ Click **More info → Run anyway**.
 
 ## What it does
 
-- **Many instances at once.** Each instance has its own root folder holding its desktop sign-in and its
-  Claude Code data.
-- **Separate Claude Code sign-in per instance.** Open Claude Code from an instance's menu and it's signed in as
+- **Many accounts at once.** Each account has its own folder holding its desktop sign-in and its Claude Code data.
+- **Start or Open.** Start a closed account, or bring a running one to the front.
+- **Separate Claude Code sign-in per account.** Open Claude Code from an account's menu and it's signed in as
   that account.
-- **Correct emails shown.** Each card shows which email the desktop app and Claude Code are signed in with.
-- **Choose where data lives.** Set a default folder for new instances, or move any instance's folder or its
-  Claude Code sessions folder. The old folder is always kept.
-- **Export and import sessions.** Save sessions to one zip, then import into any instance on any PC.
+- **Correct emails shown**, refreshed by themselves.
+- **Sessions screen.** Search, tick, export, copy to another account, or import from a file.
+- **Folders tab.** See, open or change where each account is saved. The old folder is always kept.
+- **Automatic.** Routine setup and Claude Code updates happen by themselves. You only see a card when it needs you.
 - **Fast, safe close.** Closes Claude the way Windows does at shutdown. It's quick, and sign-ins and data stay in place.
-- **Update notices.** A badge shows whether Claude is up to date. If an update is ready while windows are open,
-  a banner asks you to restart them when it suits you. Nothing closes on its own.
-- **Light, dark or system theme**, and a window that fits any size and display scaling.
+- **Claude updates.** If one is ready while windows are open, a card asks you to restart them when it suits you.
+  Nothing closes on its own.
+- **Light, dark or system theme.**
 - **Tray icon**, plus optional Start menu shortcut and start with Windows.
 
-## Moving sessions to another PC
+## Your sessions
 
-1. On the old PC: an instance's **⋯** menu → **Export sessions…** It saves one zip. The instance can stay open.
-2. Copy the zip to the new PC.
-3. On the new PC: the **⋯** menu of the instance you want them in → **Import sessions…** and pick the zip.
-4. If your projects are in different folders on the new PC, Claude Manager asks where each one is now.
+Click **Sessions** on an account, tick what you want, then choose **Copy to…** or **Export…**.
+**Import from file…** adds an exported zip. These exports hold only the ticked sessions.
 
-The zip holds your Claude Code sessions, history, todos, plans, settings, agents, skills, commands, plugins,
-MCP servers, and the desktop app's Code session list.
+To move everything to another PC, use an account's **⋯** menu → **Export sessions…**, copy the zip over, and use
+**⋯** → **Import sessions…** there. If your projects are in different folders, Claude Manager asks where each one is.
+That full export also holds history, todos, plans, settings, agents, skills, commands, plugins and MCP servers.
 
-It never holds a sign-in. You sign in once on the new PC. Claude desktop chats are saved in your Claude account
-online and show up as soon as you sign in.
+No export ever holds a sign-in. Claude desktop chats are saved in your Claude account online.
 
-Importing only adds. Nothing already there is overwritten or deleted.
+Importing only adds, so nothing is overwritten, and copying a session again doesn't update the earlier copy.
 
-> MCP server settings can contain API keys. Treat an export like a private file.
+> Exports hold your conversations, and MCP server settings can contain API keys. Treat them as private files.
 
 ## Use it from Claude
 
-Click **Connect Claude sessions** once. After that, any Claude window or Claude Code session can list, open,
-close, add, rename and move instances, and export or import sessions. For example, ask
-*"open my work instance"* or *"which accounts are running?"*
+Claude Manager sets this up by itself. Any Claude window or Claude Code session can then list, open,
+close, add, rename and move accounts, and export or import sessions. For example, ask
+*"open my work account"* or *"which accounts are running?"*
 
 It also adds `cmgr` to your PATH. Run `cmgr --help` in a terminal to see the commands.
 
 ## Your data
 
-- Claude Manager never deletes your folders. Removing an instance only takes it off the list.
+- Claude Manager never deletes your folders. Removing an account only takes it off the list.
 - Moving a folder copies it and keeps the old one.
-- Before it changes a Claude config file, it saves a backup next to it.
+- It adds its tools to each account's Claude config by itself, and saves a backup next to a file before changing it.
 - Its own settings live next to `ClaudeManager.exe`.
-- The only internet connection Claude Manager makes is to GitHub, to check for a newer version of itself.
-  Nothing about you is sent. It gets Claude updates from the Microsoft Store copy already on your PC.
+- It checks GitHub for a newer version of itself and runs Claude Code's own updater (`claude update`).
+  Claude Manager sends nothing about you. Claude desktop updates come from the Microsoft Store copy on your PC.
 
 ## Updating
 
-When a new version is out, a banner appears in Claude Manager with an **Update now** button. It downloads
+When a new version is out, a card appears in Claude Manager with an **Update now** button. It downloads
 the new version from this page, checks it, swaps it in and restarts. Your Claude windows and sessions keep
-running, and your instances and settings are kept. You can also download the zip and unzip it over the old folder.
+running, and your accounts and settings are kept. You can also download the zip and unzip it over the old folder.
 
 ---
 
