@@ -96,12 +96,14 @@ It also adds `cmgr` to your PATH. Run `cmgr --help` in a terminal to see the com
 - Moving a folder copies it and keeps the old one.
 - Before it changes a Claude config file, it saves a backup next to it.
 - Its own settings live next to `ClaudeManager.exe`.
-- Claude Manager itself makes no internet connections. It gets Claude updates from the Microsoft Store copy
-  already on your PC.
+- The only internet connection Claude Manager makes is to GitHub, to check for a newer version of itself.
+  Nothing about you is sent. It gets Claude updates from the Microsoft Store copy already on your PC.
 
 ## Updating
 
-Download the new zip and unzip it over the old folder. Your instances and settings are kept.
+When a new version is out, a banner appears in Claude Manager with an **Update now** button. It downloads
+the new version from this page, checks it, swaps it in and restarts. Your Claude windows and sessions keep
+running, and your instances and settings are kept. You can also download the zip and unzip it over the old folder.
 
 ---
 
