@@ -19,6 +19,10 @@
   <img alt="Version" src="https://img.shields.io/badge/version-0.1-D97757">
 </p>
 
+<p align="center">
+  <img src="assets/screens/demo.gif" width="704" alt="Opening an account's sessions, ticking two of them, then viewing its folders">
+</p>
+
 ---
 
 ## Why
@@ -36,6 +40,20 @@ Claude Manager lets you:
 - **Take it anywhere.** It's one portable folder you can run from any drive or PC.
 - **Move your sessions.** Pick sessions and copy them to another account, or export them and import on another PC.
 - **Control Claude from Claude.** Any Claude session can open, close and add accounts for you.
+
+## Screenshots
+
+**Your accounts**
+
+<img src="assets/screens/main.png" width="560" alt="Main window with two accounts, Start buttons and Add account">
+
+**Sessions:** tick what you want, then copy it to another account or export it
+
+<img src="assets/screens/sessions.png" width="560" alt="Sessions screen with two of five sessions ticked">
+
+**Folders:** see, open or change where an account is saved
+
+<img src="assets/screens/folders.png" width="560" alt="Folders tab showing the account folder and the Claude Code sessions folder">
 
 ## Download and start
 
