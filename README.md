@@ -13,6 +13,12 @@
   <a href="../../releases/latest"><b>⬇ Download the latest version</b></a>
 </p>
 
+<p align="center">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4">
+  <img alt="Portable" src="https://img.shields.io/badge/install-none%2C%20portable-6E6E6E">
+  <img alt="Version" src="https://img.shields.io/badge/version-0.1-D97757">
+</p>
+
 ---
 
 ## Why
@@ -62,7 +68,7 @@ Click **More info → Run anyway**.
 - **Fast, safe close.** Closes Claude the way Windows does at shutdown. It's quick, and sign-ins and data stay in place.
 - **Update notices.** A badge shows whether Claude is up to date. If an update is ready while windows are open,
   a banner asks you to restart them when it suits you. Nothing closes on its own.
-- **Light, dark or system theme.**
+- **Light, dark or system theme**, and a window that fits any size and display scaling.
 - **Tray icon**, plus optional Start menu shortcut and start with Windows.
 
 ## Moving sessions to another PC
