@@ -16,7 +16,7 @@
 <p align="center">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4">
   <img alt="Portable" src="https://img.shields.io/badge/install-none%2C%20portable-6E6E6E">
-  <img alt="Version" src="https://img.shields.io/badge/version-0.1-D97757">
+  <img alt="Version" src="https://img.shields.io/badge/version-0.2-D97757">
 </p>
 
 <p align="center">
