@@ -1,4 +1,4 @@
-# AI Manager v0.3
+# AI Manager v0.3.1
 
 Run Claude accounts, ChatGPT, Perplexity and separate Chrome profiles side by side on Windows 10 or 11 x64. Save window layouts, move selected windows between displays and drag them together.
 
@@ -12,9 +12,13 @@ Run Claude accounts, ChatGPT, Perplexity and separate Chrome profiles side by si
 2. Use **Add AI** for a website or installed program. For another Claude desktop sign-in, install Claude from the Microsoft Store and choose **••• → Add Claude account**.
 3. Select windows and choose **Tile** or **Equal size + link**. Minimize to the tray to keep automatic checks active.
 
+## Updating from v0.3
+
+Exit AI Manager from the tray and close clients using its MCP bridge. Extract the full ZIP over the old app folder and reopen AI Manager. Your accounts and layouts stay in your Windows profile.
+
 ## Moving from Claude Manager v0.2
 
-Quit the old manager and extract v0.3 into a new folder. This is a manual upgrade. AI Manager imports account references from the default old data locations on first use. Keep your old profile folders. If you used a custom location, copy accounts.json and settings.json to %LOCALAPPDATA%\AI Workspace\Accounts before first launch. Remove the old shortcuts and claude-manager MCP entry once you have checked your accounts. The standalone session and folder management screens from v0.2 are not included.
+Quit the old manager and extract v0.3.1 into a new folder. This is a manual upgrade. AI Manager imports account references from the default old data locations on first use. Keep your old profile folders. If you used a custom location, copy accounts.json and settings.json to %LOCALAPPDATA%\AI Workspace\Accounts before first launch. Remove the old shortcuts and claude-manager MCP entry once you have checked your accounts. The standalone session and folder management screens from v0.2 are not included.
 
 ## Updates
 
