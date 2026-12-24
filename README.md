@@ -1,52 +1,42 @@
-# AI Manager v0.3.2
+# AI Manager
 
-Keep ChatGPT, Claude and other AI apps open side by side on Windows. Give each web profile its own sign-in, then save your favorite window arrangements across displays.
+All your AI apps and accounts on one screen, on Windows. Claude and ChatGPT can also talk to each other through it, without copy and paste.
 
-**[Download for Windows 10 or 11 x64](https://github.com/WessamMahjoob/ClaudeManager/releases/download/v0.3.2/AI-Manager-v0.3.2-win-x64.zip)** · [Release notes](https://github.com/WessamMahjoob/ClaudeManager/releases/tag/v0.3.2)
+**[Download for Windows 10 or 11 x64](https://github.com/WessamMahjoob/ClaudeManager/releases/latest)** · [What's new in 1.0](https://github.com/WessamMahjoob/ClaudeManager/releases/tag/v1.0.0)
 
-AI Manager now shows saved profiles while it checks for open windows in the background.
+![Four accounts with their usage and Focus or Open buttons](assets/home.png)
 
-![Switching between saved layouts, tiling four windows and undoing the change](assets/layouts.gif)
+## What it does
 
-[Window layouts · MP4](https://github.com/WessamMahjoob/ClaudeManager/releases/download/v0.3.2/Window-layouts.mp4) · [Add a profile · MP4](https://github.com/WessamMahjoob/ClaudeManager/releases/download/v0.3.2/Add-profile.mp4)
+- **Accounts side by side.** Several Claude and ChatGPT accounts, each with its own sign-in. Perplexity and other apps built on Chromium or Electron can have separate instances too.
+- **Open, focus, close, force close**, hide the others, or open and close everything at once.
+- **Usage** of each Claude and ChatGPT account, next to its name.
+- **Layouts.** Put open windows side by side, or save an arrangement and bring it back.
+- **Updates.** One check keeps every Claude copy on the version you have from the Microsoft Store.
+- **In the tray** when you close the window, with a small panel for quick access.
 
-<details>
-<summary>Watch how to add a separate Gemini sign-in</summary>
+## Let Claude and ChatGPT work together
 
-Choose **Add AI**, select **Gemini**, give the profile a name and click **Add profile**. Choose **Sign in** when you're ready to connect the account.
+![The server screen, showing which apps are online and what each did last](assets/server.png)
 
-![Adding a Gemini profile named Studio](assets/add-profile.gif)
+1. Open **Server** and choose **Connect** for each app, then restart that app.
+2. For ChatGPT, choose **••• → Let AIs open sessions here** on the same screen, and restart ChatGPT when it asks.
+3. Ask in Claude: *"Have Codex make a fox icon, and review it."* Codex works in its own session in the ChatGPT app while you watch.
+4. The other way round works too. If no Claude session is listening, Claude answers with text only and opens the conversation as a new session. To let a session answer with its own tools, type *"Listen for Codex"* in it.
 
-</details>
+**Good to know**
+- AI Manager writes only in its own Codex sessions, and never answers a permission question for you. Codex keeps the permissions you gave it.
+- Codex sessions for other AIs need a local debug port in ChatGPT. While ChatGPT is open, any program on your PC could use that port. It is off until you turn it on.
+- Messages use your normal Claude and ChatGPT limits. The conversations are kept on your PC until you choose **Clear history**.
 
-### Screenshots
+## Install
 
-| Side by side | Focus | Add a profile |
-| --- | --- | --- |
-| [![Two windows on each display](assets/ai-manager.png)](assets/ai-manager.png) | [![One main window and three on the second display](assets/focus.png)](assets/focus.png) | [![Website and Windows app options](assets/add-profile.png)](assets/add-profile.png) |
+1. Extract the whole ZIP to a folder that stays where it is.
+2. Open **AI Manager.exe**. It is not signed, so Windows may show a warning the first time.
+3. Choose **Add AI**, or **Add** next to accounts that were found on your PC.
 
-The demos use sample profiles and simulated displays.
+Claude, ChatGPT and other apps are not included. Install them first. Windows 10 may need Microsoft's [WebView2 runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 
-## Get started
+Coming from 0.3? Follow the [upgrade steps](https://github.com/WessamMahjoob/ClaudeManager/releases/tag/v1.0.0). Website profiles are not in 1.0; [v0.3.2](https://github.com/WessamMahjoob/ClaudeManager/releases/tag/v0.3.2) stays available.
 
-1. Extract the full ZIP into a writable folder. Keep the files together and open **AI Manager.exe**.
-2. Use **Add AI** for a website or installed program. For another Claude desktop sign-in, install Claude from the Microsoft Store and choose **••• → Add Claude account**.
-3. Select windows and choose **Tile** or **Equal size + link**. Minimize to the tray to keep automatic checks active.
-
-## Updating from v0.3 or v0.3.1
-
-Exit AI Manager from the tray and close clients using its MCP bridge. Extract the full ZIP over the old app folder and reopen AI Manager. Your accounts and layouts stay in your Windows profile.
-
-## Moving from Claude Manager v0.2
-
-Quit the old manager and extract v0.3.2 into a new folder. This is a manual upgrade. AI Manager imports account references from the default old data locations on first use. Keep your old profile folders. If you used a custom location, copy accounts.json and settings.json to %LOCALAPPDATA%\AI Workspace\Accounts before first launch. Remove the old shortcuts and claude-manager MCP entry once you have checked your accounts. The standalone session and folder management screens from v0.2 are not included.
-
-## Updates
-
-While running, AI Manager checks every six hours. Open **••• → Update status** for results or **Check for updates** to run now. WinGet upgrades matching installed ChatGPT, Microsoft Store Claude and Store Perplexity packages when idle. Unmatched installations rely on their own updaters. Claude Code uses its native updater. Portable Claude copies sync from installed Store Claude when idle and before launch. Keep Store updates enabled. Custom executables and AI Manager itself require their own updates.
-
-## Connect assistants
-
-Choose **Connect AI** to copy the local MCP settings. Set AIM_PEER in the server environment to claude or gpt for the shared inbox. Restart your clients. Use send_message and check_inbox for asynchronous exchanges. Each side shares its inbox across local accounts. Messages are stored locally and purged after seven days on the next inbox operation.
-
-For a direct reply, ask_claude and ask_gpt send your supplied text to the corresponding signed-in CLI. Provider limits or charges may apply. Review what you share. See AI-Manager-API.txt in the ZIP for setup and examples.
+AI Manager is an independent project, not made or endorsed by Anthropic or OpenAI. The screenshots use sample accounts.
